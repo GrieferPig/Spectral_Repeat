@@ -1,0 +1,29 @@
+{
+    "version": 4,
+    "configurations": [
+        {
+            "name": "Win32",
+            "configurationProvider": "ms-vscode.cmake-tools",
+            "includePath": [
+                "${workspaceFolder}/src",
+                "${env:JUCE_SRC}",
+                "${env:JUCE_SRC}/modules",
+                "${env:JUCE_SRC}/modules/**",
+                "${workspaceFolder}/build/JUCE_build/modules",
+                "${workspaceFolder}/build/JUCE_build/modules/**",
+                "${workspaceFolder}/build/SpectralRepeat_artefacts/JuceLibraryCode",
+                "${workspaceFolder}/build/SpectralRepeat_artefacts/JuceLibraryCode/**"
+            ],
+            "defines": [
+                "JUCE_WEB_BROWSER=0",
+                "JUCE_USE_CURL=0",
+                "JUCE_VST3_CAN_REPLACE_VST2=0",
+                "JUCE_DISPLAY_SPLASH_SCREEN=0"
+            ],
+            "compilerPath": "cl.exe",
+            "cStandard": "c17",
+            "cppStandard": "c++20",
+            "intelliSenseMode": "windows-msvc-x64"
+        }
+    ]
+}
